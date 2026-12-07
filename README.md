@@ -12,7 +12,7 @@ accident coming before it happens?
 detection on dashcam video. YOLOv8n for detection, a Kalman-filter tracker and a
 calibration-free risk score on top. Evaluated on 108 labelled clips from a public dashcam
 set: it catches 64% of near misses with a false alert on one normal clip in four, and runs
-at 39 frames per second on a single CPU core. The README states what failed as well as what
+at 39 frames per second at 320 px input on a single CPU core. The README states what failed as well as what
 worked.
 
 **[ai-lead-crew](https://github.com/MarkJosephAlfred/ai-lead-crew)** - a multi-agent system
